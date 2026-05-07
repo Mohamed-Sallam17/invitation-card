@@ -1,17 +1,55 @@
-:root {
-  --text: #6b6375;
-  --text-h: #08060d;
-  --bg: #fff;
-  --border: #e5e4e7;
-  --code-bg: #f4f3ec;
-  --accent: #aa3bff;
-  --accent-bg: rgba(170, 59, 255, 0.1);
-  --accent-border: rgba(170, 59, 255, 0.5);
-  --social-bg: rgba(244, 243, 236, 0.5);
-  --shadow:
-    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+@import "tailwindcss";
 
+:root {
+  --text: #2D2D2D;
+  --text-h: #630D16;
+  --bg: #F9F7F2;
+  --border: #C5A059;
+  --primary-font: "Playfair", serif;
+  --dancing-font: "Dancing Script";
   @media (max-width: 1024px) {
     font-size: 16px;
   }
+}
+
+body{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+  font-family: "Dancing Script", cursive;
+  background-color: var(--bg);
+  position: relative;
+}
+
+/* Gold Flower */
+.gold-flower-top{
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 150px;
+  rotate: 180deg;
+}
+.gold-flower-bottom{
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 150px;
+}
+
+/* CountDown */
+.time{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 1rem;
+    border: 2px solid var(--border);
+}
+.time h2{
+  font-size: 18px;
+}
+.time p {
+  font-size: 22px;
+  font-weight: bold;
 }
