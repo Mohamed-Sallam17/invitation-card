@@ -21,7 +21,7 @@ useEffect(()=>{
     <>
     <img className='gold-flower-top' src={goldFlower} alt='gold-flower' data-aos="fade-right"/> 
     <img className='gold-flower-bottom' src={goldFlower} alt='gold-flower'/> 
-      {/* <Envelope/> */}
+      <Envelope/>
       <Countdown data-aos="fade-up"/>
     </>
   )

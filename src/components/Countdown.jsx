@@ -36,7 +36,7 @@ function Countdown(props) {
 
     },[])
     return (
-        <section className="countdown flex items-center justify-center flex-col" {...props}>
+        <section className="countdown flex items-center justify-center flex-col mt-4" {...props}>
             <h2 className="text-3xl f-bold" style={{ color: "var(--text-h)" }}> Until We Say I Do </h2>
             <div className="timebox flex justify-between items-center mt-4 gap-2">
                 <div className="time">
